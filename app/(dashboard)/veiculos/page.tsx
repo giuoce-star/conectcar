@@ -15,8 +15,8 @@ export default async function VeiculosPage() {
   });
 
   return (
-    <div className="p-8">
-      <div className="flex items-center justify-between mb-8">
+    <div className="p-4 md:p-8">
+      <div className="flex items-center justify-between mb-8 gap-3">
         <div>
           <h1 className="text-2xl font-bold" style={{ color: "#0D1B5E" }}>Veículos</h1>
           <p className="text-sm text-gray-400">{veiculos?.length ?? 0} veículos cadastrados</p>

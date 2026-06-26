@@ -97,7 +97,7 @@ export default function VeiculoDetalhePage() {
   const diasCasa = differenceInDays(new Date(), new Date(veiculo.data_entrada ?? veiculo.criado_em));
 
   return (
-    <div className="p-8 max-w-3xl">
+    <div className="p-4 md:p-8 max-w-3xl">
       <Link href="/veiculos" className="flex items-center gap-2 text-sm text-gray-400 hover:text-gray-600 mb-6">
         <ArrowLeft size={16} /> Voltar
       </Link>
@@ -168,16 +168,16 @@ export default function VeiculoDetalhePage() {
           <p className="text-sm text-gray-400 mb-4">Nenhuma manutenção registrada.</p>
         )}
 
-        <div className="grid grid-cols-[1fr_auto_auto] gap-2 items-end">
+        <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto_auto] gap-2 sm:items-end">
           <div className="flex flex-col gap-1">
             <label className="text-xs font-semibold text-gray-500">Descrição do serviço</label>
             <input value={manutDesc} onChange={e => setManutDesc(e.target.value)} onKeyDown={e => { if (e.key === "Enter") { e.preventDefault(); addManutencao(); } }} className={input} placeholder="Ex: Reparo no ar condicionado" />
           </div>
           <div className="flex flex-col gap-1">
             <label className="text-xs font-semibold text-gray-500">Valor (R$)</label>
-            <input value={manutValor} onChange={e => setManutValor(formatMoney(e.target.value))} onKeyDown={e => { if (e.key === "Enter") { e.preventDefault(); addManutencao(); } }} className={input + " w-32"} placeholder="0,00" />
+            <input value={manutValor} onChange={e => setManutValor(formatMoney(e.target.value))} onKeyDown={e => { if (e.key === "Enter") { e.preventDefault(); addManutencao(); } }} className={input + " sm:w-32"} placeholder="0,00" />
           </div>
-          <button onClick={addManutencao} className="flex items-center gap-1 px-4 py-2.5 rounded-lg text-sm font-semibold text-white transition hover:opacity-90" style={{ background: "#0D1B5E" }}>
+          <button onClick={addManutencao} className="flex items-center justify-center gap-1 px-4 py-2.5 rounded-lg text-sm font-semibold text-white transition hover:opacity-90" style={{ background: "#0D1B5E" }}>
             <Plus size={16} /> Add
           </button>
         </div>

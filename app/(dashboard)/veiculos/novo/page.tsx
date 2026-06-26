@@ -123,7 +123,7 @@ export default function NovoVeiculoPage() {
   }
 
   return (
-    <div className="p-8 max-w-2xl">
+    <div className="p-4 md:p-8 max-w-2xl">
       <Link href="/veiculos" className="flex items-center gap-2 text-sm text-gray-400 hover:text-gray-600 mb-6">
         <ArrowLeft size={16} /> Voltar
       </Link>
@@ -254,7 +254,7 @@ export default function NovoVeiculoPage() {
             </div>
           )}
 
-          <div className="grid grid-cols-[1fr_auto_auto] gap-2 items-end">
+          <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto_auto] gap-2 sm:items-end">
             <Field label="Descrição do serviço">
               <input
                 value={manutDesc}
@@ -269,14 +269,14 @@ export default function NovoVeiculoPage() {
                 value={manutValor}
                 onChange={e => setManutValor(formatMoney(e.target.value))}
                 onKeyDown={e => { if (e.key === "Enter") { e.preventDefault(); addManutencao(); } }}
-                className={input + " w-32"}
+                className={input + " sm:w-32"}
                 placeholder="0,00"
               />
             </Field>
             <button
               type="button"
               onClick={addManutencao}
-              className="flex items-center gap-1 px-4 py-2.5 rounded-lg text-sm font-semibold text-white transition hover:opacity-90"
+              className="flex items-center justify-center gap-1 px-4 py-2.5 rounded-lg text-sm font-semibold text-white transition hover:opacity-90"
               style={{ background: "#0D1B5E" }}
             >
               <Plus size={16} /> Add

@@ -58,8 +58,8 @@ export default function NegociacoesPage() {
   };
 
   return (
-    <div className="p-8">
-      <div className="flex items-center justify-between mb-8">
+    <div className="p-4 md:p-8">
+      <div className="flex items-center justify-between mb-8 gap-3">
         <div>
           <h1 className="text-2xl font-bold" style={{ color: "#0D1B5E" }}>Negociações</h1>
           <p className="text-sm text-gray-400">{negociacoes.length} registradas</p>

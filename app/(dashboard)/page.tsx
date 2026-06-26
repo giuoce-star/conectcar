@@ -31,7 +31,7 @@ export default async function DashboardPage() {
   const dateStr = today.toLocaleDateString("pt-BR", { day: "numeric", month: "long", year: "numeric" });
 
   return (
-    <div className="p-8">
+    <div className="p-4 md:p-8">
       <div className="mb-8">
         <h1 className="text-2xl font-bold" style={{ color: "#0D1B5E" }}>Dashboard</h1>
         <p className="text-sm text-gray-400 capitalize">{dayOfWeek}, {dateStr}</p>

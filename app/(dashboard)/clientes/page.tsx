@@ -44,8 +44,8 @@ export default function ClientesPage() {
   }
 
   return (
-    <div className="p-8">
-      <div className="flex items-center justify-between mb-8">
+    <div className="p-4 md:p-8">
+      <div className="flex items-center justify-between mb-8 gap-3">
         <div>
           <h1 className="text-2xl font-bold" style={{ color: "#0D1B5E" }}>Clientes</h1>
           <p className="text-sm text-gray-400">{clientes.length} cadastrados</p>
@@ -115,8 +115,8 @@ export default function ClientesPage() {
           <p className="text-gray-400 text-sm">Nenhum cliente cadastrado ainda.</p>
         </div>
       ) : (
-        <div className="bg-white rounded-2xl shadow-sm overflow-hidden">
-          <table className="w-full text-sm">
+        <div className="bg-white rounded-2xl shadow-sm overflow-x-auto">
+          <table className="w-full text-sm min-w-[640px]">
             <thead>
               <tr className="border-b border-gray-100">
                 <th className="text-left px-6 py-4 text-xs font-semibold text-gray-400 uppercase tracking-wide">Nome</th>
