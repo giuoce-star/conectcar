@@ -2,12 +2,13 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
-import { LayoutDashboard, Car, Users, Handshake, Settings, LogOut, Menu, X } from "lucide-react";
+import { LayoutDashboard, Car, Users, Handshake, Calculator, Settings, LogOut, Menu, X } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 
 const nav = [
   { href: "/", label: "Dashboard", icon: LayoutDashboard },
   { href: "/veiculos", label: "Veículos", icon: Car },
+  { href: "/simulador", label: "Simulador", icon: Calculator },
   { href: "/clientes", label: "Clientes", icon: Users },
   { href: "/negociacoes", label: "Negociações", icon: Handshake },
   { href: "/configuracoes", label: "Configurações", icon: Settings },
